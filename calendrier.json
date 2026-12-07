@@ -41513,6 +41513,14 @@
   },
   {
     "date": "2026-12-11",
+    "titre": "3ème festival de Noël de Stanislas - tournoi de Blitz",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74905",
+    "cadence": "Blitz",
+    "lieu": "54 - NANCY",
+    "arbitre": "FROMHERZ Audrey"
+  },
+  {
+    "date": "2026-12-11",
     "titre": "599e Rapide Fide du Canal",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=72651",
     "cadence": "Rapide",
@@ -41654,6 +41662,22 @@
     "cadence": "Lente",
     "lieu": "95 - EPINAY SUR SEINE",
     "arbitre": "LAUER Alban"
+  },
+  {
+    "date": "2026-12-12",
+    "titre": "3ème festival de Noël de Stanislas - Tournoi rapide",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74906",
+    "cadence": "Rapide",
+    "lieu": "54 - NANCY",
+    "arbitre": "FROMHERZ Audrey"
+  },
+  {
+    "date": "2026-12-12",
+    "titre": "3ème festival de Noël de Stanislas - Tournoi rapide non classé débutant-découverte",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74907",
+    "cadence": "Rapide",
+    "lieu": "54 - NANCY",
+    "arbitre": "FROMHERZ Audrey"
   },
   {
     "date": "2026-12-12",
