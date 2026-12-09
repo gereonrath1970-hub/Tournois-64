@@ -42225,6 +42225,14 @@
   },
   {
     "date": "2026-12-16",
+    "titre": "3e Tournoi Marcel Jean",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74927",
+    "cadence": "Lente",
+    "lieu": "58 - LA CHARITE SUR LOIRE",
+    "arbitre": "LORENZO Alfredo"
+  },
+  {
+    "date": "2026-12-16",
     "titre": "519è Rapide FIDE Interchess -2000 (réservé aux débutants adultes jeunes et enfants)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74774",
     "cadence": "Rapide",
@@ -42393,6 +42401,14 @@
   },
   {
     "date": "2026-12-17",
+    "titre": "3e Tournoi Marcel Jean",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74927",
+    "cadence": "Lente",
+    "lieu": "58 - LA CHARITE SUR LOIRE",
+    "arbitre": "LORENZO Alfredo"
+  },
+  {
+    "date": "2026-12-17",
     "titre": "520è Rapide FIDE Interchess",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74775",
     "cadence": "Rapide",
@@ -42441,11 +42457,19 @@
   },
   {
     "date": "2026-12-18",
-    "titre": "2er tournoi du 25ème anniversaire d'Alexis Cahen",
+    "titre": "2eme tournoi du 25ème anniversaire d'Alexis Cahen",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74854",
     "cadence": "Lente",
     "lieu": "57 - METZ",
     "arbitre": "DILLENSCHNEIDER Erne"
+  },
+  {
+    "date": "2026-12-18",
+    "titre": "3e Tournoi Marcel Jean",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74927",
+    "cadence": "Lente",
+    "lieu": "58 - LA CHARITE SUR LOIRE",
+    "arbitre": "LORENZO Alfredo"
   },
   {
     "date": "2026-12-18",
@@ -43757,7 +43781,7 @@
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73432",
     "cadence": "Lente",
     "lieu": "56 - HENNEBONT",
-    "arbitre": "PLAT Sammy"
+    "arbitre": "MALRY Celia"
   },
   {
     "date": "2026-12-20",
@@ -43765,7 +43789,7 @@
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73472",
     "cadence": "Lente",
     "lieu": "56 - HENNEBONT",
-    "arbitre": "PLAT Sammy"
+    "arbitre": "MALRY Celia"
   },
   {
     "date": "2026-12-20",
@@ -44217,6 +44241,14 @@
   },
   {
     "date": "2026-12-23",
+    "titre": "524è Rapide FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74934",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-23",
     "titre": "Tournoi de Noël 2026 du Creonnais",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74129",
     "cadence": "Lente",
@@ -44240,12 +44272,44 @@
     "arbitre": "LALIEU Charles"
   },
   {
+    "date": "2026-12-25",
+    "titre": "135è Blitz FIDE Interchess",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74930",
+    "cadence": "Blitz",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-25",
+    "titre": "310è Open FIDE Interchess de 3 Rondes -1800",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74928",
+    "cadence": "Lente",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-25",
+    "titre": "525è Rapide FIDE Interchess -2200",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74929",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
     "date": "2026-12-26",
     "titre": "10e blitz de Chambéry",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74886",
     "cadence": "Blitz",
     "lieu": "73 - CHAMBERY",
     "arbitre": "FRION Sandrine"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "16ème Open de Noël du CEIT",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74947",
+    "cadence": "Lente",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
   },
   {
     "date": "2026-12-26",
@@ -44286,6 +44350,22 @@
     "cadence": "Lente",
     "lieu": "40 - MONT DE MARSAN",
     "arbitre": "LUCAZEAU Alain"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "311è Open FIDE Interchess de 3 Rondes (réservé elo fide de 1700 à 2200 )",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74931",
+    "cadence": "Lente",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-26",
+    "titre": "312è Open FIDE Interchess de 3 Rondes -1700",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74932",
+    "cadence": "Lente",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-12-26",
@@ -44353,6 +44433,14 @@
   },
   {
     "date": "2026-12-26",
+    "titre": "526è Rapide FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74933",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-26",
     "titre": "Blitz FIDE de Noël de Perpignan 26 Décembre 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74156",
     "cadence": "Blitz",
@@ -44406,6 +44494,14 @@
     "cadence": "Lente",
     "lieu": "69 - LYON",
     "arbitre": "MATHIEU Christophe"
+  },
+  {
+    "date": "2026-12-27",
+    "titre": "16ème Open de Noël du CEIT",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74947",
+    "cadence": "Lente",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
   },
   {
     "date": "2026-12-27",
@@ -44577,6 +44673,14 @@
   },
   {
     "date": "2026-12-27",
+    "titre": "Tournoi rapide 2026 de la Maison de la Culture Arménienne",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74949",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "BOGDANOVSKY Sonia"
+  },
+  {
+    "date": "2026-12-27",
     "titre": "XX Trophée International de Lyon - Open B -1800 elo",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73971",
     "cadence": "Lente",
@@ -44590,6 +44694,14 @@
     "cadence": "Lente",
     "lieu": "69 - LYON",
     "arbitre": "MATHIEU Christophe"
+  },
+  {
+    "date": "2026-12-28",
+    "titre": "16ème Open de Noël du CEIT",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74947",
+    "cadence": "Lente",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
   },
   {
     "date": "2026-12-28",
@@ -44793,6 +44905,14 @@
   },
   {
     "date": "2026-12-29",
+    "titre": "16ème Open de Noël du CEIT",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74947",
+    "cadence": "Lente",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
+  },
+  {
+    "date": "2026-12-29",
     "titre": "20e Open FIDE de l'Echecs Club Montpellier",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73717",
     "cadence": "Lente",
@@ -44982,6 +45102,14 @@
     "cadence": "Lente",
     "lieu": "69 - LYON",
     "arbitre": "MATHIEU Christophe"
+  },
+  {
+    "date": "2026-12-30",
+    "titre": "16ème Open de Noël du CEIT",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74947",
+    "cadence": "Lente",
+    "lieu": "31 - TOULOUSE",
+    "arbitre": "VAN ELST Andreas"
   },
   {
     "date": "2026-12-30",
