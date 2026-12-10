@@ -43137,6 +43137,14 @@
   },
   {
     "date": "2026-12-19",
+    "titre": "Tournoi de Vincennes du 19-12-2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74959",
+    "cadence": "Lente",
+    "lieu": "94 - VINCENNES",
+    "arbitre": "PINCON Stephane"
+  },
+  {
+    "date": "2026-12-19",
     "titre": "Tournoi ecole d'échecs du Vésinet T4 2026",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74435",
     "cadence": "Lente",
