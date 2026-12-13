@@ -40529,6 +40529,38 @@
   },
   {
     "date": "2026-12-06",
+    "titre": "ANNULE Championnat de l'Allier U10",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74556",
+    "cadence": "Lente",
+    "lieu": "03 - COMMENTRY",
+    "arbitre": "BONNICHON Arnaud"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "ANNULE Championnat de l'Allier U12",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74557",
+    "cadence": "Lente",
+    "lieu": "03 - COMMENTRY",
+    "arbitre": "BONNICHON Arnaud"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "ANNULE Championnat de l'Allier U14",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74558",
+    "cadence": "Lente",
+    "lieu": "03 - COMMENTRY",
+    "arbitre": "BONNICHON Arnaud"
+  },
+  {
+    "date": "2026-12-06",
+    "titre": "ANNULE Championnat de l'Allier U8",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74555",
+    "cadence": "Lente",
+    "lieu": "03 - COMMENTRY",
+    "arbitre": "BONNICHON Arnaud"
+  },
+  {
+    "date": "2026-12-06",
     "titre": "Championnat Morbihan 2026 mixte U8",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74310",
     "cadence": "Lente",
@@ -40673,40 +40705,8 @@
   },
   {
     "date": "2026-12-06",
-    "titre": "Championnat de l'Allier U10",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74556",
-    "cadence": "Lente",
-    "lieu": "03 - COMMENTRY",
-    "arbitre": "BONNICHON Arnaud"
-  },
-  {
-    "date": "2026-12-06",
-    "titre": "Championnat de l'Allier U12",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74557",
-    "cadence": "Lente",
-    "lieu": "03 - COMMENTRY",
-    "arbitre": "BONNICHON Arnaud"
-  },
-  {
-    "date": "2026-12-06",
-    "titre": "Championnat de l'Allier U14",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74558",
-    "cadence": "Lente",
-    "lieu": "03 - COMMENTRY",
-    "arbitre": "BONNICHON Arnaud"
-  },
-  {
-    "date": "2026-12-06",
-    "titre": "Championnat de l'Allier U16",
+    "titre": "Championnat de l'Allier de U8 à U16",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74559",
-    "cadence": "Lente",
-    "lieu": "03 - COMMENTRY",
-    "arbitre": "BONNICHON Arnaud"
-  },
-  {
-    "date": "2026-12-06",
-    "titre": "Championnat de l'Allier U8",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74555",
     "cadence": "Lente",
     "lieu": "03 - COMMENTRY",
     "arbitre": "BONNICHON Arnaud"
