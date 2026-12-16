@@ -41529,14 +41529,6 @@
   },
   {
     "date": "2026-12-11",
-    "titre": "Blitz décembre 2026 de Vandoeuvre-Echecs",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73821",
-    "cadence": "Blitz",
-    "lieu": "54 - VANDOEUVRE LES NANCY",
-    "arbitre": "BAABOUZ Moussa"
-  },
-  {
-    "date": "2026-12-11",
     "titre": "Championnat d'automne Annecy 2026 r5-7",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73044",
     "cadence": "Lente",
@@ -42206,6 +42198,14 @@
     "cadence": "Lente",
     "lieu": "38 - GRENOBLE",
     "arbitre": "SALINAS Pierre"
+  },
+  {
+    "date": "2026-12-15",
+    "titre": "Zonal scolaire de Mougins 2027",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=75006",
+    "cadence": "Lente",
+    "lieu": "06 - MOUGINS",
+    "arbitre": "VEDEL Alexandre"
   },
   {
     "date": "2026-12-16",
@@ -43469,7 +43469,7 @@
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74691",
     "cadence": "Lente",
     "lieu": "74 - SEVRIER",
-    "arbitre": "WLASSEWITCH Sylvain"
+    "arbitre": "OBERFALCER Nathan"
   },
   {
     "date": "2026-12-20",
@@ -43493,7 +43493,7 @@
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74692",
     "cadence": "Lente",
     "lieu": "74 - SEVRIER",
-    "arbitre": "WLASSEWITCH Sylvain"
+    "arbitre": "OBERFALCER Nathan"
   },
   {
     "date": "2026-12-20",
@@ -44241,6 +44241,14 @@
   },
   {
     "date": "2026-12-23",
+    "titre": "2026-Noël chez Angèle",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=75031",
+    "cadence": "Lente",
+    "lieu": "14 - COLLEVILLE MONTGOMERY",
+    "arbitre": "HOUETTE Sebastien"
+  },
+  {
+    "date": "2026-12-23",
     "titre": "23e Open de Vandoeuvre 2026 - Tournoi A (2000 et plus)",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=73522",
     "cadence": "Lente",
@@ -44521,14 +44529,6 @@
   },
   {
     "date": "2026-12-27",
-    "titre": "134è Rapide d'entrainement FFE Interchess de 3 rondes -2000",
-    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74983",
-    "cadence": "Rapide",
-    "lieu": "75 - PARIS",
-    "arbitre": "PHAM Hieu Tuong"
-  },
-  {
-    "date": "2026-12-27",
     "titre": "136è Blitz FIDE Interchess",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74982",
     "cadence": "Blitz",
@@ -44614,6 +44614,14 @@
     "cadence": "Lente",
     "lieu": "75 - PARIS",
     "arbitre": "GRALL Gwenole"
+  },
+  {
+    "date": "2026-12-27",
+    "titre": "34è rapide d'entrainement FFE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74983",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "PHAM Hieu Tuong"
   },
   {
     "date": "2026-12-27",
@@ -44952,6 +44960,14 @@
     "arbitre": "MATHIEU Christophe"
   },
   {
+    "date": "2026-12-28",
+    "titre": "les rencontres jeunes (+1400) de Reims décembre 2026",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=75012",
+    "cadence": "Lente",
+    "lieu": "51 - REIMS",
+    "arbitre": "BUREAU Francis"
+  },
+  {
     "date": "2026-12-29",
     "titre": "11émes Rapides Jeunes de Noel de Gouesnou",
     "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=74344",
@@ -45286,6 +45302,14 @@
     "cadence": "Lente",
     "lieu": "13 - MARSEILLE",
     "arbitre": "ESCAFRE Stephane"
+  },
+  {
+    "date": "2026-12-30",
+    "titre": "528è Rapide FIDE Interchess -2000 (conseillé aux débutants adultes jeunes et enfants)",
+    "url_source": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=75011",
+    "cadence": "Rapide",
+    "lieu": "75 - PARIS",
+    "arbitre": "GRALL Gwenole"
   },
   {
     "date": "2026-12-30",
